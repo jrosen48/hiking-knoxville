@@ -9,7 +9,7 @@ by Katie and Joshua Rosenberg
 
 *Available for preorder now wherever books are sold!*
 
-[UT Press](https://utpress.org/9798895274248/hiking-knoxville/) · [Union Ave Books](https://unionavebooks.com/book/9798895274248) · [Bookshop.org](https://bookshop.org/books/hiking-knoxville/9798895274248) · [Barnes & Noble](https://www.barnesandnoble.com/w/1119385105?ean=9798895274248) · [Amazon](https://www.amazon.com/s?k=9798895274248)
+[UT Press](https://utpress.org/9798895274248/hiking-knoxville/){.btn .btn-book} [Union Ave Books](https://unionavebooks.com/book/9798895274248){.btn .btn-book} [Bookshop.org](https://bookshop.org/books/hiking-knoxville/9798895274248){.btn .btn-book} [Barnes & Noble](https://www.barnesandnoble.com/w/1119385105?ean=9798895274248){.btn .btn-book} [Amazon](https://www.amazon.com/s?k=9798895274248){.btn .btn-book}
 
 ---
 
@@ -29,7 +29,7 @@ Also available in ebook formats
 
 Read sample chapters: [Seven Islands](seven-islands.qmd) · [Honey Creek](honey-creek.qmd) · [Middle Prong](middle-prong.qmd)
 
-[Sell sheet (PDF)](files/hiking-knoxville-sell-sheet.pdf)
+[Sell sheet (PDF)](files/hiking-knoxville-sell-sheet.pdf){.btn .btn-book}
 
 ---
 

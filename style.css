@@ -172,3 +172,21 @@ figcaption {
   font-size: 0.9em;
   color: var(--highlight-gray);
 }
+
+/*Buttons*/
+.btn-book {
+  font-family: var(--font-body);
+  color: var(--txt-color);
+  background-color: var(--main-bg-color);
+  border: 1px solid var(--highlight-darker-green);
+  border-radius: 4px;
+  padding: 0.35rem 0.9rem;
+  margin: 0 0.4rem 0.5rem 0;
+}
+
+.btn-book:hover,
+.btn-book:focus {
+  color: var(--txt-color);
+  background-color: #f1f9f9;
+  border-color: var(--highlight-darker-green);
+}
