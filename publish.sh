@@ -5,6 +5,8 @@
 # The site is rendered into a temporary folder and then copied into docs/.
 # Rendering straight into docs/ inside OneDrive can leave the folder renamed
 # to "docs 2", and a push would then publish an empty site.
+#
+# docs/CNAME holds the site's domain name. GitHub writes it, and it is left alone here.
 
 set -e
 cd "$(dirname "$0")"
@@ -20,13 +22,16 @@ if [ -e "docs 2" ] || [ ! -f docs/index.html ]; then
   exit 1
 fi
 
+# Pick up anything changed on GitHub itself, such as the domain file docs/CNAME.
+git pull -q --ff-only origin main
+
 OUT="$(mktemp -d)"
 "$QUARTO" render --output-dir "$OUT"
 if [ ! -f "$OUT/index.html" ]; then
   echo "Stopped: the render did not produce index.html." >&2
   exit 1
 fi
-rsync -a --delete --exclude "/docs" --exclude ".DS_Store" "$OUT"/ docs/
+rsync -a --delete --exclude "/docs" --exclude "/CNAME" --exclude ".DS_Store" "$OUT"/ docs/
 rm -rf "$OUT"
 
 git add -A .
