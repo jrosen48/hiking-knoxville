@@ -190,3 +190,14 @@ figcaption {
   background-color: #f1f9f9;
   border-color: var(--highlight-darker-green);
 }
+
+/*Home page: cover beside the text*/
+.book-top {
+  align-items: start;
+  margin-bottom: 1rem;
+}
+
+.book-top img {
+  width: 100%;
+  max-width: 380px;
+}
