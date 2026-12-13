@@ -1,0 +1,38 @@
+---
+title: "Overview of the Hikes"
+---
+
+This overview table includes key information about the 30 hikes. Please see each chapter description for more details, including information about whether pets are allowed, whether parking passes are required, the availability of restrooms, and the accessibility of the trails for strollers and wheelchairs.
+
+| Trail Name | Location | Time from Knoxville | Trail Distance (Mi.) | Elevation | Best Ages |
+|:-----------|:---------|:--------------------|:---------------------|:----------|:----------|
+| Seven Islands | Seven Islands State Birding Park | 30 mins | 2.3 | Gentle | Toddlers, Little kids, and Big kids |
+| Ijams Riverside | Ijams Nature Center | 10–15 mins | 1.05 | Moderate | Toddlers and Little kids |
+| Lakeshore Park | Lakeshore Park | 10–15 mins | 2.2 | Gentle | Toddlers, Little kids, and Big kids |
+| High Ground Park | High Ground Park | 10–15 mins | 0.7 | Gentle | Toddlers and Little kids |
+| Aspire Park | Aspire Park | 30 mins | 2.2 | Moderate | Toddlers and Little kids |
+| UT Arboretum | University of Tennessee Arboretum | 25–30 mins | 0.9 | Gentle | Toddlers and Little kids |
+| Knox-Blount Greenway | Knox-Blount Greenway | 5–10 mins | 2.3 | Gentle | Toddlers and Little kids |
+| Sequoyah Park | Sequoyah Park | 10–15 mins | 2.1 | Flat | Toddlers and Little kids |
+| Ijams Crag | Ijams Nature Center | 10–15 mins | 1.5 | Moderate | Little kids and Big kids |
+| William Hastie | William Hastie Natural Area | 15 mins | 1.3 | Flat | Toddlers and Little kids |
+| Sharp’s Ridge | Sharp’s Ridge Memorial Park | 10 mins | 2.3 | Moderate | Little kids |
+| Norris Dam | Norris Dam State Park | 30 mins | 2.3 | Gentle | Little kids and Big kids |
+| House Mountain | House Mountain State Natural Area | 30 mins | 2.3 | Steep | Pre-teens and older |
+| Emory Gap Falls | Frozen Head State Park | 1 hr 5 mins | 2.4 | Moderate | Little kids |
+| Obed Point | Obed Wild & Scenic River | 1 hr 15 mins | 3.6 | Gentle | Little kids and Big kids |
+| Bandy Creek Campground | Big South Fork NRRA | 1 hr 30 mins | 1.3 | Flat | Toddlers and Little kids |
+| Fall Branch Falls | Big South Fork NRRA | 1 hr 30 mins | 3.6 | Moderate | Big kids and Pre-teens and older |
+| Twin Arches | Big South Fork NRRA | 2 hrs | 1.2 | Moderate | Little kids and Big kids |
+| Angel Falls Overlook | Big South Fork NRRA | 1 hr 30 mins | 2.8 | Gentle | Little kids and Big kids |
+| Honey Creek | Big South Fork NRRA | 1 hr 30 mins | 4.4 | Steep | Big kids and Pre-teens and older |
+| Spruce Flats Falls | Great Smoky Mountains NP | 50 mins | 1.6 | Moderate | Big kids and Pre-teens and older |
+| Little River | Great Smoky Mountains NP | 1 hr | 5.5 | Moderate | Little kids, Big kids, and Pre-teens and older |
+| Mouse Creek | Great Smoky Mountains NP | 1 hr 5 mins | 4.0 | Moderate | Little kids and Big kids |
+| Middle Prong | Great Smoky Mountains NP | 1 hr 5 mins | Up to 7.6 | Moderate | All ages |
+| Abrams Creek | Great Smoky Mountains NP | 55 mins | 5.6 | Moderate | All ages |
+| Look Rock | Great Smoky Mountains NP | 45 mins | 1.0 | Moderate (steep sections) | Toddlers and Little kids |
+| Chestnut Top | Great Smoky Mountains NP | 45 mins | 2.6 | Steep | Big kids |
+| Abrams Falls | Great Smoky Mountains NP | 1 hr 30 mins | 5.0 | Steep | Big kids and Pre-teens and older |
+| Andrews Bald | Great Smoky Mountains NP | 1 hr 45 mins | 3.6 | Moderate | Big kids and Pre-teens and older |
+| Alum Cave Bluffs | Great Smoky Mountains NP | 1 hr 15 mins | 4.5 | Very Steep | Big kids and Pre-teens and older |

@@ -1,0 +1,46 @@
+project:
+  type: website
+  output-dir: docs
+  resources:
+    - files/
+    - .nojekyll
+  render:
+    - index.qmd
+    - a-story-about-a-hike.qmd
+    - getting-ready.qmd
+    - the-hikes.qmd
+    - seven-islands.qmd
+    - honey-creek.qmd
+    - middle-prong.qmd
+
+website:
+  title: "Hiking Knoxville"
+  page-footer:
+    center: "© 2026 Katie and Joshua Rosenberg. All rights reserved."
+  navbar:
+    background: light
+    left:
+      - href: index.qmd
+        text: Home
+      - text: "The Book"
+        menu:
+          - href: a-story-about-a-hike.qmd
+            text: "A Story About a Hike"
+          - href: getting-ready.qmd
+            text: "Getting Ready for Your First Hike"
+          - href: the-hikes.qmd
+            text: "Overview of the Hikes"
+      - text: "Sample Chapters"
+        menu:
+          - href: seven-islands.qmd
+            text: "Seven Islands"
+          - href: honey-creek.qmd
+            text: "Honey Creek"
+          - href: middle-prong.qmd
+            text: "Middle Prong"
+
+format:
+  html:
+    theme: cosmo
+    css: style.css
+    toc: false
